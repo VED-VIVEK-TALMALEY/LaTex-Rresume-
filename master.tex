@@ -1,0 +1,225 @@
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage[T1]{fontenc}
+
+\definecolor{light-grey}{gray}{0.83}
+\definecolor{dark-grey}{gray}{0.3}
+\definecolor{text-grey}{gray}{.08}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\footskip}{4.5pt}
+
+\addtolength{\oddsidemargin}{-0.55in}
+\addtolength{\evensidemargin}{0in}
+\addtolength{\textwidth}{1.1in}
+\addtolength{\topmargin}{-.65in}
+\addtolength{\textheight}{1.3in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+    \bfseries \vspace{2pt} \raggedright \large
+}{}{0em}{}[\color{light-grey}{\titlerule[2pt]} \vspace{-4pt}]
+
+\newcommand{\resumeItem}[1]{
+  \item\small{#1 \vspace{-1pt}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & {\color{dark-grey}\small #2}\vspace{1pt}\\
+      \textit{#3} & {\color{dark-grey}\small #4}\\
+    \end{tabular*}\vspace{-4pt}
+}
+
+% Project heading: name + date on row 1, links + tech on row 2
+\newcommand{\resumeProjectHeading}[3]{
+  \item\begin{minipage}[t]{\textwidth}
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & {\color{dark-grey}\small #3}\\
+    \end{tabular*}
+    {\small #2}
+  \end{minipage}\vspace{-2pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{
+  \begin{itemize}[leftmargin=0in, label={}, itemsep=5pt, parsep=0pt]
+}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+\newcommand{\resumeItemListStart}{
+  \begin{itemize}[leftmargin=0.2in, topsep=2pt, itemsep=0pt, parsep=0pt]
+}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{0pt}}
+
+\color{text-grey}
+
+\begin{document}
+
+% ================================================================
+% HEADING
+% ================================================================
+\begin{center}
+    \textbf{\Huge Ved Vivek Talmaley} \\ \vspace{4pt}
+    \small
+    \texttt{9867550773} \hspace{2pt} $|$ \hspace{2pt}
+    \texttt{vedwork21@gmail.com} \hspace{2pt} $|$ \hspace{2pt}
+    \href{https://www.linkedin.com/in/ved-vivek-talmaley-ba51a328b}{LinkedIn} \hspace{2pt} $|$ \hspace{2pt}
+    \href{https://github.com/VED-VIVEK-TALMALEY}{GitHub} \hspace{2pt} $|$ \hspace{2pt}
+    \href{https://protfolio-chi-two.vercel.app/}{Portfolio}
+\end{center}
+
+% ================================================================
+% PROFILE
+% Master version — neutral, broad, tailored per application
+% ================================================================
+\section{PROFILE}
+\small{AI \& Data Science undergraduate at SRM University with hands-on experience building and deploying production-grade software systems --- real-time Computer Vision pipelines, multimodal LLM platforms, and full-stack deep learning applications. Strong foundation in Python, C++, OOP, data structures, and experimental model development using PyTorch and Hugging Face. Proven collaborator in cross-functional engineering teams with a track record of shipping systems that work at scale.}
+
+% ================================================================
+% SKILLS
+% Full master list — trim rows per JD when tailoring
+% ================================================================
+\section{SKILLS}
+\begin{itemize}[leftmargin=0in, label={}, itemsep=1pt, parsep=0pt]
+  \small{
+  \item \begin{tabular}[t]{@{}p{1.6in}p{4.8in}@{}}
+    \textbf{Languages}         & : Python, C++, SQL, JavaScript, TypeScript, HTML/CSS \\[1pt]
+    \textbf{LLM \& GenAI}      & : LoRA/QLoRA Fine-Tuning, PEFT, RAG Pipelines, Prompt Engineering, Multimodal Inference, Embeddings \\[1pt]
+    \textbf{AI / ML}           & : PyTorch, TensorFlow, Scikit-learn, Hugging Face Transformers, OpenCV, MediaPipe \\[1pt]
+    \textbf{NLP}               & : Tokenization, Seq2Seq, Attention Mechanisms, BLEU Scoring, Experiment Tracking, Error Analysis \\[1pt]
+    \textbf{Web \& Backend}    & : React, Flask, FastAPI, Express.js, Node.js, Streamlit, REST APIs \\[1pt]
+    \textbf{Infra \& Tools}    & : Docker, Git/GitHub, CI/CD, Uvicorn, Zod Validation, TTL Caching, GPU Training \\[1pt]
+    \textbf{CS Fundamentals}   & : Data Structures \& Algorithms, OOP, System Design, Software Architecture, Agile Development \\[1pt]
+  \end{tabular}
+  }
+\end{itemize}
+
+% ================================================================
+% PROJECTS
+% All 3 projects with FULL bullets — trim to 2-3 per project when tailoring
+% ================================================================
+\section{PROJECTS}
+\resumeSubHeadingListStart
+
+  % ------- PROJECT 1: TerraSight -------
+  % GitHub: https://github.com/VED-VIVEK-TALMALEY/TerraSight.git
+  % Live:   https://terrasight.streamlit.app/
+  \resumeProjectHeading
+      {TerraSight --- Multimodal AI for Earth Observation}
+      {\href{https://github.com/VED-VIVEK-TALMALEY/TerraSight.git}{GitHub} $|$
+       \href{https://terrasight.streamlit.app/}{Live Demo} $|$
+       \textit{Python, PyTorch, HuggingFace, PEFT, FastAPI, Express.js, React, TypeScript}}
+      {Nov. 2025 -- Present}
+      \resumeItemListStart
+        % BULLET A — Model architecture (use for LLM/AI/research roles)
+        \resumeItem{Designed a custom \textbf{SpectralViT + GPT-2 multimodal LLM} with band-aware spectral attention for 13-band ISRO satellite imagery; fine-tuned via LoRA/PEFT across a 3-stage pipeline --- vision-language pretraining, instruction tuning, and domain fine-tuning.}
+        % BULLET B — Training results and evaluation (use for research/applied science roles)
+        \resumeItem{Achieved \textbf{41.3\% training loss reduction} over 7 epochs; ran ablation studies and benchmarks tracking \textbf{VQA accuracy, BLEU scores, and EO-specific terminology coverage} across baseline and fine-tuned checkpoints.}
+        % BULLET C — Full-stack system / inference (use for SWE/systems/backend roles)
+        \resumeItem{Built a 4-layer production system (React + TypeScript $\rightarrow$ Express.js orchestration $\rightarrow$ FastAPI ML backend $\rightarrow$ SpectralViT+GPT-2) with TTL caching, Zod validation, and batch decoding; reduced inference latency by \textbf{$\sim$30\%}.}
+        % BULLET D — Team / patent (always include)
+        \resumeItem{Led a 3--4 member team through full research-to-deployment lifecycle (spec $\rightarrow$ implementation $\rightarrow$ review $\rightarrow$ deployment). \textit{Patent Filing in Preparation --- TerraSight Multimodal Satellite Image Analysis Pipeline.}}
+      \resumeItemListEnd
+
+  % ------- PROJECT 2: Brain Tumour Detection -------
+  % GitHub: https://github.com/VED-VIVEK-TALMALEY/CNN-BRAIN-TUMOUR-DETECTION-.git
+  % Live:   https://braintumoro.streamlit.app/
+  \resumeProjectHeading
+      {Brain Tumour Detection Using Deep Learning}
+      {\href{https://github.com/VED-VIVEK-TALMALEY/CNN-BRAIN-TUMOUR-DETECTION-.git}{GitHub} $|$
+       \href{https://braintumoro.streamlit.app/}{Live Demo} $|$
+       \textit{Python, PyTorch, CNN, Flask, Streamlit}}
+      {Mar. 2025 -- Aug. 2025}
+      \resumeItemListStart
+        % BULLET A — Model experiments (use for research/ML roles)
+        \resumeItem{Ran controlled model experiments improving CNN MRI classification accuracy from \textbf{85\% to 95\%} via data augmentation, learning rate scheduling, and iterative architecture tuning; reduced validation loss by \textbf{12\%}.}
+        % BULLET B — Full-stack deployment (use for SWE/backend roles)
+        \resumeItem{Designed and deployed a full-stack Flask REST backend + Streamlit frontend serving \textbf{150+ unique users}; optimized inference pipeline reducing prediction response time by \textbf{30\%}.}
+        % BULLET C — Open source impact (always strong to include)
+        \resumeItem{Open-source codebase received \textbf{20+ GitHub stars and 10+ forks}; led processing of \textbf{200+ brain MRI scans} referenced by 5+ international research groups.}
+      \resumeItemListEnd
+
+  % ------- PROJECT 3: Gesture Intelligence Engine -------
+  % GitHub: https://github.com/VED-VIVEK-TALMALEY/H.A.R.V.E.Y-AI-ASSISTENT
+  \resumeProjectHeading
+      {Real-Time Gesture Intelligence Engine}
+      {\href{https://github.com/VED-VIVEK-TALMALEY/H.A.R.V.E.Y-AI-ASSISTENT}{GitHub} $|$
+       \textit{Python, PyTorch, OpenCV, MediaPipe}}
+      {Nov. 2025 -- Present}
+      \resumeItemListStart
+        % BULLET A — Pipeline performance (always include)
+        \resumeItem{Architected a modular real-time CV inference pipeline applying OOP design, deterministic event arbitration, and memory-conscious data structures to sustain \textbf{60+ FPS, $<$100 ms latency, $>$95\% gesture accuracy}.}
+        % BULLET B — Accuracy + system design (use for SWE/systems roles)
+        \resumeItem{Achieved $>$95\% gesture accuracy and $<$3\% false positives via confidence-weighted classification; designed with explicit separation of concerns for maintainability and language portability.}
+        % BULLET C — Automation engine (use for systems/backend roles)
+        \resumeItem{Built an event-driven automation engine supporting \textbf{10+ system actions} within a \textbf{$<$500 MB} memory footprint via bounded processing queues and OOP-based modular design.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+% ================================================================
+% ACHIEVEMENTS
+% ================================================================
+\section{ACHIEVEMENTS}
+\begin{itemize}[leftmargin=0in, label={}, itemsep=2pt, parsep=0pt]
+  \small{
+  \item \textbf{Deloitte Hacksplosion 2026 --- Team Lead} \hspace{4pt} {\color{dark-grey}\small 2026} \\[1pt]
+  Cleared \textbf{2 competitive rounds} among \textbf{22,000+ participants} (India-wide, 3rd \& 4th year engineering); currently leading team through Round 3 covering architecture design, task allocation, and end-to-end solution delivery.
+  }
+\end{itemize}
+
+% ================================================================
+% CERTIFICATIONS
+% ================================================================
+\section{CERTIFICATIONS}
+\begin{itemize}[leftmargin=0in, label={}, itemsep=2pt, parsep=0pt]
+  \small{
+  % SAP — verified, Credly link active
+  \item \href{https://www.credly.com/badges/1a036c8a-c3cb-4a0e-a06e-d2dd36d703b6/public_url}{\textbf{SAP Certified -- SAP Generative AI Developer}} \textit{--- SAP} \hspace{6pt} {\color{dark-grey}\small\textit{Issued: Mar 2026}}
+  % MongoDB — add verify link when complete
+  \item \textbf{MongoDB Certified Application Developer} \textit{--- MongoDB} \hspace{6pt} {\color{dark-grey}\small\textit{(In Progress)}}
+  % Udemy — ML cert: https://www.udemy.com/certificate/UC-308200aa-f426-445f-8510-c9be0a55e146/
+  \item \href{https://www.udemy.com/certificate/UC-308200aa-f426-445f-8510-c9be0a55e146/}{Machine Learning \& AI in Python \& R} \textit{--- Udemy}
+  % Udemy — Web cert: https://www.udemy.com/certificate/UC-4870649a-8145-409c-bb83-b79ec5b3c1df/
+  \item \href{https://www.udemy.com/certificate/UC-4870649a-8145-409c-bb83-b79ec5b3c1df/}{Full Stack Web Development} \textit{--- Udemy}
+  % AWS — add link when credential is received
+  % \item \textbf{AWS Certified AI Practitioner} \textit{--- Amazon Web Services} \hspace{6pt} {\color{dark-grey}\small\textit{Add link when received}}
+  }
+\end{itemize}
+
+% ================================================================
+% EDUCATION
+% ================================================================
+\section{EDUCATION}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {SRM University}{Jul. 2023 -- Aug. 2027}
+    {Bachelor of Technology (B.Tech), Computer Science and Engineering}{Chennai, India}
+    \resumeItemListStart
+      % Full coursework list — trim to relevant ones per JD
+      \resumeItem{\textbf{Relevant Coursework}: Data Structures \& Algorithms, OOP, Machine Learning, NLP, Deep Learning, Computer Graphics, Database Systems, Computer Networks, Statistical Modeling, Software Engineering}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\end{document}
